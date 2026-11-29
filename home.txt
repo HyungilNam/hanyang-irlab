@@ -11,6 +11,7 @@
 # lede 와 lede2 가 영어 두 문단, ledeko 와 lede2ko 가 그에 대응하는 한국어 두 문단입니다.
 # *별표* 로 감싼 부분은 파란색으로 강조됩니다.  /  는 그 자리에서 줄바꿈입니다.
 # 대문 오른쪽의 연구 분야 네 가지는 research.txt 에서 그대로 가져옵니다.
+# areasnote / areasnoteko 는 그 네 가지가 어디에 쓰이는지 한 줄로 적는 자리입니다.
 
 block: hero
 eyebrow: Hanyang University ERICA · ICT Convergence / Human–Computer Interaction
@@ -23,6 +24,8 @@ lede2ko: XR, Human–Computer Interaction, 컴퓨터 비전·그래픽스, 지�
 cta: See the research
 areashead: What we work on
 areasheadko: 연구 분야
+areasnote: From healthcare and industrial safety to education, training and everyday life.
+areasnoteko: 의료, 산업 안전, 교육·훈련, 그리고 일상에 적용됩니다.
 areasmore: All four areas in detail
 
 ---

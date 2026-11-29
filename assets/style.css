@@ -237,6 +237,18 @@ header.top nav a.enter:hover { background: var(--navy); color: #fff; }
 .area-list span { display: block; margin-top: 4px; color: var(--muted); font-size: 13.5px; line-height: 1.5; }
 /* One column once the tiles would be too narrow for the picture to read. */
 @media (max-width: 560px) { .area-list { grid-template-columns: 1fr; } }
+
+/* "Used in" at the foot of each research card. Set apart from the description with a rule so it
+   reads as a list of places rather than more prose - it is what a visitor from a hospital or a
+   plant is scanning for. Fields the work can carry into, not a client list. */
+.card-fields { margin: 16px 0 0; padding-top: 12px; border-top: 1px solid var(--line-soft);
+  font-size: 13.5px; color: var(--muted); line-height: 1.5; }
+.card-fields b { display: block; margin-bottom: 5px; font-size: 11px; font-weight: 700;
+  letter-spacing: .12em; text-transform: uppercase; color: var(--deep); }
+.card-fields .fko { display: block; margin-top: 3px; }
+/* and the same answer in one line on the home page, under "What we work on" */
+.areas-note { margin: 0 0 16px; font-size: 13.5px; color: var(--muted); line-height: 1.5; }
+.areas-note .ko-inline { display: block; margin-top: 2px; }
 .areas-more {
   display: inline-block; margin-top: 14px; color: var(--navy);
   font-weight: 600; font-size: 14.5px; text-decoration: none;

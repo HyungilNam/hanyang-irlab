@@ -227,6 +227,13 @@
     put(".lede-ko", emphasis(b.ledeko || ""));
     put(".lede2", emphasis(b.lede2 || ""));
     put(".lede2-ko", emphasis(b.lede2ko || ""));
+    // One line under "What we work on": the home page said nothing at all about where any of this
+    // is used, and that is the first thing a visitor from a hospital or a plant wants to know.
+    var note = root.querySelector(".areas-note");
+    if (note && b.areasnote) {
+      note.innerHTML = esc(b.areasnote) +
+        (b.areasnoteko ? ' <span class="ko-inline">' + esc(b.areasnoteko) + "</span>" : "");
+    }
     var cta = root.querySelector(".cta-row .btn.primary");
     if (cta && b.cta) {
       cta.innerHTML = esc(b.cta) +
@@ -423,8 +430,21 @@
                 '</a>'
               : areaIcon(a.icon || "")) +
             '<h3>' + esc(a.title).replace(/\s*\/\s*/, "<br>") + '</h3>' +
-            (a.ko ? '<p class="ko">' + esc(a.ko) + '</p>' : "") +
+            // English then Korean, the order every other block on the site uses - the heading, the
+            // page lede, the home tiles and the "applies to" line below all run that way, and these
+            // cards were the one place that ran the other way round.
             (a.body ? '<p>' + esc(a.body) + '</p>' : "") +
+            (a.ko ? '<p class="ko">' + esc(a.ko) + '</p>' : "") +
+            // The settings the area applies to. Set off below the description on purpose: it is a
+            // list of places, not more prose, and it is the one thing a visitor from a hospital or
+            // a plant is looking for. These are fields the work can carry into, not a client list -
+            // some already have papers behind them, others are where the direction leads, and the
+            // publication page is one click away for anyone who wants the evidence.
+            (a.fields
+              ? '<p class="card-fields"><b>Applies to</b>' + esc(a.fields) +
+                  (a.fieldsko ? '<span class="fko">' + esc(a.fieldsko) + '</span>' : "") +
+                '</p>'
+              : "") +
             '</article>';
         }).join("");
         onReveal();
