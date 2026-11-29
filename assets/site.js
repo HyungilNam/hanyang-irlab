@@ -276,9 +276,17 @@
         var items = parseRecords(text);
         if (!items.length) return;
         heroAreas.innerHTML = items.map(function (a) {
-          return "<li>" + areaIcon(a.icon || "") + "<div><b>" +
-            esc(a.title).replace(/\s*\/\s*/, "<br>") + "</b>" +
-            (a.ko ? "<span>" + esc(a.ko) + "</span>" : "") +
+          // Only the first half of the title here - the part before the "/" names the field, the
+          // part after it lists the sub-areas, which is detail the research page is for. Likewise
+          // "shortko:" rather than "ko:": one line, so four pictures fit where four paragraphs were.
+          var head = esc(a.title).split(/\s*\/\s*/)[0];
+          var line = a.shortko || a.ko || "";
+          return "<li>" +
+            (a.image
+              ? '<img src="assets/research/' + esc(a.image) + '" alt="" loading="lazy">'
+              : areaIcon(a.icon || "")) +
+            "<div><b>" + head + "</b>" +
+            (line ? "<span>" + esc(line) + "</span>" : "") +
             "</div></li>";
         }).join("");
         onReveal();

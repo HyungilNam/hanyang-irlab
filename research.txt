@@ -6,7 +6,8 @@
 #
 #   badge   : 카드 위의 작은 라벨 (예: 01 — Understand & Represent)
 #   title   : 제목. / 를 넣으면 그 자리에서 줄바꿈됩니다 (윗줄 = 분야, 아랫줄 = 세부).
-#   ko      : 한국어 한두 문장
+#   ko      : 한국어 한두 문장 (연구 페이지 카드에 들어갑니다)
+#   shortko : 대문 오른쪽 목록에 쓰는 한 줄 요약. 없으면 ko 가 대신 쓰입니다
 #   body    : 영어 설명
 #   icon    : represent | interact | adapt | connect  ← 카드에 그려지는 상징 아이콘
 #   image   : 카드 맨 위에 들어갈 그림 파일 이름 (assets/research/ 안). 없으면 icon 이 대신 그려집니다.
@@ -23,6 +24,7 @@ icon: represent
 image: area01_spatial.jpg
 caption: Illustration - a real room and its machine-readable reconstruction
 title: Spatial Computing / Vision, Graphics & 3D Representation
+shortko: 공간과 사물을 기계가 읽을 수 있는 형태로
 ko: 실제 사물과 공간을 기계가 추론할 수 있는 형태로 복원하고, 다시 사실적으로 그려냅니다. 나머지 연구가 모두 이 층 위에 올라갑니다.
 body: Turning real objects and spaces into something a machine can reason about — geometry, material, layout — and rendering it convincingly. Everything else stands on this layer; the work now is making it fast and automatic enough to run outside the lab.
 
@@ -33,6 +35,7 @@ icon: interact
 image: area02_embodied.jpg
 caption: Illustration - three people sharing one virtual object
 title: Embodied & Spatial Interaction / XR, Multimodal & Body-Based Interaction
+shortko: 몸과 공간을 입력으로 삼는 상호작용
 ko: 화면과 마우스가 아니라 몸과 공간을 입력으로 삼는 상호작용을 설계합니다. 여러 사람이 실시간으로 함께 쓰는 데까지 밀고 갑니다.
 body: Interaction that takes the body and the space around it as its input rather than a screen and a mouse — how people move, reach and act together. We are building toward interaction that holds in real time, on a headset, for several people at once.
 
@@ -43,6 +46,7 @@ icon: adapt
 image: area03_human.jpg
 caption: Illustration - an agent matching a person's posture
 title: Human Understanding & Embodied Agents / Human Behavior, Social & Adaptive Interaction
+shortko: 사람을 읽고, 그에 맞춰 반응하는 에이전트
 ko: 음성·제스처·시선에서 사람의 상태를 읽어 내고, 그에 맞춰 반응하는 에이전트를 만듭니다. 읽어 낸 것을 다음 사람에게도 통하는 모델로 씁니다.
 body: Reading a person's cognitive, emotional and social state from voice, gesture and gaze, and turning what is read into behavior an agent can actually run. The aim is models general enough to carry from one person, and one session, to the next.
 
@@ -53,5 +57,6 @@ icon: connect
 image: area04_physical.jpg
 caption: Illustration - a digital twin running ahead of the real arm
 title: Physical AI & Digital Twins / Real-World Intelligent Systems
+shortko: 현실에서 실제로 작동하는 AI와 디지털 트윈
 ko: 물리 세계에서 실제로 작동하는 AI와, 현실을 비추는 데서 나아가 예측하고 행동하는 디지털 트윈을 만듭니다. 병원·교실·배관 현장에서 돌아가는 것이 목표입니다.
 body: Intelligence that acts in the physical world, and twins that do more than mirror it — they predict and act back. That needs plumbing sturdy enough to run a lab system where the stakes are real: a hospital, a classroom, a pipeline.

@@ -223,15 +223,20 @@ header.top nav a.enter:hover { background: var(--navy); color: #fff; }
   text-transform: uppercase; color: var(--deep);
 }
 .areas-head .ko-head { text-transform: none; letter-spacing: 0; }
-.area-list { list-style: none; margin: 0; padding: 0; }
-.area-list li {
-  display: grid; grid-template-columns: 34px 1fr; gap: 16px; align-items: start;
-  padding: 16px 0; border-bottom: 1px solid var(--line-soft);
+/* Two by two, each area carrying the same picture the research card shows. The long sentence
+   that belongs on the research page is replaced here by one short line (research.txt shortko:),
+   which is what makes four pictures fit in less height than four paragraphs took. */
+.area-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 20px 16px; }
+.area-list li { display: block; padding: 0; border-bottom: 0; }
+.area-list img {
+  width: 100%; height: 112px; object-fit: cover; display: block;
+  border: 1px solid var(--line); margin: 0 0 10px;
 }
-.area-list li:last-child { border-bottom: 0; padding-bottom: 6px; }
-.area-list .area-icon { width: 34px; height: 34px; margin: 2px 0 0; }
-.area-list b { display: block; font-size: 15.5px; font-weight: 700; letter-spacing: -0.015em; }
-.area-list span { display: block; margin-top: 4px; color: var(--muted); font-size: 14px; line-height: 1.55; }
+.area-list .area-icon { width: 34px; height: 34px; margin: 0 0 10px; }
+.area-list b { display: block; font-size: 14.5px; font-weight: 700; letter-spacing: -0.015em; }
+.area-list span { display: block; margin-top: 4px; color: var(--muted); font-size: 13.5px; line-height: 1.5; }
+/* One column once the tiles would be too narrow for the picture to read. */
+@media (max-width: 560px) { .area-list { grid-template-columns: 1fr; } }
 .areas-more {
   display: inline-block; margin-top: 14px; color: var(--navy);
   font-weight: 600; font-size: 14.5px; text-decoration: none;
