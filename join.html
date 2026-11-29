@@ -32,6 +32,12 @@
         <span class="ko-name">지능형 현실 연구실</span>
         <span class="en-name">Intelligent Reality Lab</span>
       </span>
+      <!-- Voxel, the lab mascot, in a headset. Part of the lockup rather than a
+           decoration, which is why he sits inside the brand link beside the name. -->
+      <span class="voxel-mark" aria-hidden="true">
+        <img src="assets/brand/voxel/voxel-hmd-344.png" width="344" height="190"
+             alt="" decoding="async">
+      </span>
     </a>
     <a class="univ-link" href="https://www.hanyang.ac.kr/" rel="noopener"
        aria-label="Hanyang University ERICA">
@@ -40,49 +46,63 @@
     </a>
   </div>
   <nav class="wrap mainnav" aria-label="Main menu">
-    <a href="index.html">Home <span class="ko-inline">홈</span></a>
-    <a href="research.html">Research <span class="ko-inline">연구</span></a>
-    <a href="publications.html">Publications <span class="ko-inline">논문</span></a>
-    <a href="news.html">News <span class="ko-inline">소식</span></a>
-    <a href="teaching.html">Teaching <span class="ko-inline">수업</span></a>
-    <a href="people.html">People <span class="ko-inline">구성원</span></a>
-    <a href="collaboration.html">Collaboration <span class="ko-inline">협력</span></a>
-    <a class="active" href="join.html">Join <span class="ko-inline">합류</span></a>
-    <a class="enter" href="xr/">Virtual Lab <span class="ko-inline">가상 연구실</span></a>
+    <a href="index.html">Home</a>
+    <a href="research.html">Research</a>
+    <a href="publications.html">Publications</a>
+    <a href="news.html">News</a>
+    <a href="teaching.html">Teaching</a>
+    <a href="people.html">People</a>
+    <a href="collaboration.html">Collaboration</a>
+    <a class="active" href="join.html">Join</a>
+    <a class="enter" href="xr/">Virtual Lab</a>
+    </span>
   </nav>
 </header>
 
 
 <div class="wrap">
-  <section class="page-head">
-    <h1>Join us <span class="ko-head">함께 하기</span></h1>
-    <p class="lead">Come in and ask before you apply.
-      <span class="ko-inline">지원하기 전에, 먼저 들어와서 물어보세요.</span></p>
+  <section class="page-head join-head head-voxel">
+    <div class="head-voxel-text">
+      <h1>Join us <span class="ko-head">함께 하기</span></h1>
+      <p class="lead">Come in and ask before you apply.
+        <span class="ko-inline">지원하기 전에, 먼저 들어와서 물어보세요.</span></p>
+    </div>
+    <!-- Voxel at his largest, at the one page on the site that is an invitation; the join-head
+         class is what makes him bigger here than on the other page heads. He is drawn entirely
+         from the animation frames rather than having them laid over the still image, because
+         the two are different renders - the stylesheet records the measurement and the cost.
+         Both images live in the stylesheet so that only one of them is ever fetched: the frames
+         normally, the still when motion is turned down.
+         Decorative - the heading already says what he is doing here. -->
+    <p class="voxel-head" aria-hidden="true"><span class="voxel-anim"></span></p>
   </section>
   <section>
-    <p>We're looking for graduate and undergraduate researchers interested in spatial computing and
-      3D representation, embodied and spatial interaction, human understanding and embodied
-      agents, or Physical AI and digital twins.
-      You do not need publications — a clear interest in one of the four areas and the willingness to
-      build things matter more.</p>
-    <p class="ko">공간 컴퓨팅과 3D 복원, 체화된·공간적 상호작용, 인간 이해와 체화된 에이전트,
-      Physical AI와 디지털 트윈에 관심 있는
-      대학원생과 학부 연구생을 상시 모집합니다. 논문 실적은 필요하지 않습니다.</p>
+    <p>We're looking for graduate and undergraduate researchers in any of the four areas below.
+      You do not need publications — a clear interest and the willingness to build things
+      matter more.</p>
+    <p class="ko">아래 네 가지 연구 분야에 관심 있는 대학원생과 학부 연구생을 상시 모집합니다.
+      논문 실적은 필요 없습니다 — 관심과 만들어 보려는 의지가 더 중요합니다.</p>
     <div class="cards three">
       <article class="card">
         <h3>Who can apply <span class="ko-inline">지원 자격</span></h3>
         <p>Graduate applicants (MS / PhD) through Hanyang ERICA, undergraduate research interns from any
           department, and visiting or exchange researchers.</p>
+        <p class="ko">한양대 ERICA 대학원 지원자(석사·박사), 학과 무관 학부 연구생,
+          그리고 방문·교환 연구자를 받습니다.</p>
       </article>
       <article class="card">
         <h3>What to prepare <span class="ko-inline">준비물</span></h3>
         <p>A short CV, a transcript, and a few sentences about what you would like to work on. A course
           project, a demo or a repository says more than a grade.</p>
+        <p class="ko">간단한 CV와 성적증명서, 그리고 하고 싶은 일을 몇 문장으로.
+          수업 프로젝트나 데모, 저장소 링크가 학점보다 많은 것을 말해 줍니다.</p>
       </article>
       <article class="card">
         <h3>When <span class="ko-inline">일정</span></h3>
         <p>Graduate admission runs twice a year; the exact windows change, so check the graduate school's
           announcements — and talk to the lab before you apply. Interns are taken all year round.</p>
+        <p class="ko">대학원 모집은 연 2회이고 일정은 해마다 바뀝니다. 대학원 공지를 확인하시고,
+          지원 전에 연구실로 먼저 연락 주세요. 학부 연구생은 상시 모집합니다.</p>
       </article>
     </div>
     <p style="margin-top:26px">The virtual lab has an <strong>admissions corner</strong> with the same three
@@ -96,8 +116,8 @@
       <li>Physical AI &amp; Digital Twins</li><li>Real-World Intelligent Systems</li>
     </ul>
     <p class="cta-row">
-      <a class="btn primary" href="xr/">Visit the admissions corner <span class="ko-inline" style="color:rgba(255,255,255,.8)">입학 상담 코너</span></a>
-      <a class="btn" href="research.html">Read about the four areas <span class="ko-inline">연구 분야</span></a>
+      <a class="btn primary" href="xr/">Visit the admissions corner</a>
+      <a class="btn" href="research.html">Read about the four areas</a>
       <a class="btn" href="mailto:skagusrlf@hanyang.ac.kr">Email us</a>
     </p>
   </section>

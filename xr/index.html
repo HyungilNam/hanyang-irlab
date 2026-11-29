@@ -32,39 +32,55 @@
         <span class="ko-name">지능형 현실 연구실</span>
         <span class="en-name">Intelligent Reality Lab</span>
       </span>
+      <!-- Voxel, the lab mascot, in a headset. Part of the lockup rather than a
+           decoration, which is why he sits inside the brand link beside the name. -->
+      <span class="voxel-mark" aria-hidden="true">
+        <img src="../assets/brand/voxel/voxel-hmd-344.png" width="344" height="190"
+             alt="" decoding="async">
+      </span>
     </a>
     <a class="univ-link" href="https://www.hanyang.ac.kr/" rel="noopener" aria-label="Hanyang University ERICA">
       <img class="univ" src="../assets/brand/hanyang-erica.png" alt="Hanyang University ERICA" onerror="this.remove()">
     </a>
   </div>
   <nav class="wrap mainnav" aria-label="Main menu">
-    <a href="../index.html">Home <span class="ko-inline">홈</span></a>
-    <a href="../research.html">Research <span class="ko-inline">연구</span></a>
-    <a href="../publications.html">Publications <span class="ko-inline">논문</span></a>
-    <a href="../news.html">News <span class="ko-inline">소식</span></a>
-    <a href="../teaching.html">Teaching <span class="ko-inline">수업</span></a>
-    <a href="../people.html">People <span class="ko-inline">구성원</span></a>
-    <a href="../collaboration.html">Collaboration <span class="ko-inline">협력</span></a>
-    <a href="../join.html">Join <span class="ko-inline">합류</span></a>
-    <a class="enter active" href="./">Virtual Lab <span class="ko-inline">가상 연구실</span></a>
+    <a href="../index.html">Home</a>
+    <a href="../research.html">Research</a>
+    <a href="../publications.html">Publications</a>
+    <a href="../news.html">News</a>
+    <a href="../teaching.html">Teaching</a>
+    <a href="../people.html">People</a>
+    <a href="../collaboration.html">Collaboration</a>
+    <a href="../join.html">Join</a>
+    <a class="enter active" href="./">Virtual Lab</a>
+    </span>
   </nav>
 </header>
 
 <div class="wrap">
 
-  <div class="hero compact">
-    <h1 id="headline">The virtual lab <em>is open</em>.</h1>
-    <p class="h1-ko">가상 연구실이 열려 있습니다.</p>
-    
-    <p class="lede">No installation. Use mouse and keyboard on a desktop, or controllers in an XR headset browser —
-      it is the same space either way. A guide agent inside will talk with you.</p>
-    <p class="ko">설치가 필요 없습니다. 데스크톱에서는 마우스와 키보드로, XR 헤드셋 브라우저에서는 컨트롤러로
-      같은 공간을 체험합니다. 공간 안의 안내 에이전트에게 말을 걸 수 있습니다.</p>
-    <p class="cta-row">
-      <a class="btn primary" id="enter" href="#" aria-disabled="true">Enter <span class="ko-inline">입장하기</span></a>
-      <a class="btn" href="#howto">How to move <span class="ko-inline">조작 방법</span></a>
-    </p>
-    <p class="muted" id="status">Checking the space address… <span class="ko-inline">공간 주소를 확인하는 중입니다…</span></p>
+  <div class="hero compact head-voxel xr-head">
+    <div class="head-voxel-text">
+      <h1 id="headline">The virtual lab <em>is open</em>.</h1>
+      <p class="h1-ko">가상 연구실이 열려 있습니다.</p>
+
+      <p class="lede">No installation. Use mouse and keyboard on a desktop, or controllers in an XR headset browser —
+        it is the same space either way. A guide agent inside will talk with you.</p>
+      <p class="ko">설치가 필요 없습니다. 데스크톱에서는 마우스와 키보드로, XR 헤드셋 브라우저에서는 컨트롤러로
+        같은 공간을 체험합니다. 공간 안의 안내 에이전트에게 말을 걸 수 있습니다.</p>
+      <p class="cta-row">
+        <a class="btn primary" id="enter" href="#" aria-disabled="true">Enter</a>
+        <a class="btn" href="#howto">How to move</a>
+      </p>
+      <p class="muted" id="status">Checking the space address… <span class="ko-inline">공간 주소를 확인하는 중입니다…</span></p>
+    </div>
+    <!-- Voxel beside the way in. This is the site's other invitation and the one with room
+         beside it, so he is larger here than on a page head and smaller than on Join; the
+         stylesheet holds the sizes and what each one costs in sharpness.
+         He is the plain pose, not the headset one in the masthead above: the headset covers
+         his eyes, and the blink is the whole reason this is a sprite strip rather than an
+         image. Decorative - the headline and the Enter button already say what to do. -->
+    <p class="voxel-head" aria-hidden="true"><span class="voxel-anim"></span></p>
   </div>
 
   <figure class="shot lead">

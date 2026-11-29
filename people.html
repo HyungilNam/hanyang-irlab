@@ -32,6 +32,12 @@
         <span class="ko-name">지능형 현실 연구실</span>
         <span class="en-name">Intelligent Reality Lab</span>
       </span>
+      <!-- Voxel, the lab mascot, in a headset. Part of the lockup rather than a
+           decoration, which is why he sits inside the brand link beside the name. -->
+      <span class="voxel-mark" aria-hidden="true">
+        <img src="assets/brand/voxel/voxel-hmd-344.png" width="344" height="190"
+             alt="" decoding="async">
+      </span>
     </a>
     <a class="univ-link" href="https://www.hanyang.ac.kr/" rel="noopener"
        aria-label="Hanyang University ERICA">
@@ -40,22 +46,28 @@
     </a>
   </div>
   <nav class="wrap mainnav" aria-label="Main menu">
-    <a href="index.html">Home <span class="ko-inline">홈</span></a>
-    <a href="research.html">Research <span class="ko-inline">연구</span></a>
-    <a href="publications.html">Publications <span class="ko-inline">논문</span></a>
-    <a href="news.html">News <span class="ko-inline">소식</span></a>
-    <a href="teaching.html">Teaching <span class="ko-inline">수업</span></a>
-    <a class="active" href="people.html">People <span class="ko-inline">구성원</span></a>
-    <a href="collaboration.html">Collaboration <span class="ko-inline">협력</span></a>
-    <a href="join.html">Join <span class="ko-inline">합류</span></a>
-    <a class="enter" href="xr/">Virtual Lab <span class="ko-inline">가상 연구실</span></a>
+    <a href="index.html">Home</a>
+    <a href="research.html">Research</a>
+    <a href="publications.html">Publications</a>
+    <a href="news.html">News</a>
+    <a href="teaching.html">Teaching</a>
+    <a class="active" href="people.html">People</a>
+    <a href="collaboration.html">Collaboration</a>
+    <a href="join.html">Join</a>
+    <a class="enter" href="xr/">Virtual Lab</a>
+    </span>
   </nav>
 </header>
 
 
 <div class="wrap">
-  <section class="page-head">
-    <h1>People <span class="ko-head">구성원</span></h1>
+  <section class="page-head head-voxel">
+    <div class="head-voxel-text">
+      <h1>People <span class="ko-head">구성원</span></h1>
+    </div>
+    <!-- Voxel beside the title, as on every page head. Decorative - the heading already says
+         what the page is, so he is hidden from a screen reader rather than described to it. -->
+    <p class="voxel-head" aria-hidden="true"><span class="voxel-anim"></span></p>
   </section>
   <section>
     <div class="pi">
@@ -70,10 +82,13 @@
         <div class="role">Principal Investigator · Hanyang University ERICA<br>
           ICT Convergence (Undergraduate) / Human–Computer Interaction (Graduate)
           <span class="ko-inline">한양대학교 ERICA · ICT융합학부(학부) / HCI(대학원)</span></div>
-        <p>Hyeongil Nam works at the intersection of computer vision and graphics to build the foundational
-          technologies and applications behind AR/VR systems. His research spans multimodal interaction —
-          from embodied agents to diverse forms of XR interaction — applied to healthcare, industry and
-          beyond, alongside foundational work in real-world 3D reconstruction, Physical AI and digital twins.</p>
+        <p>Hyeongil Nam works at the intersection of computer vision and graphics, on the technologies
+          behind AR/VR systems. His research covers multimodal interaction — embodied agents, XR
+          interaction — applied in healthcare and industry, together with 3D reconstruction of real
+          spaces, Physical AI and digital twins.</p>
+        <p class="ko">컴퓨터 비전과 그래픽스를 바탕으로 AR/VR 시스템의 기반 기술을 연구합니다.
+          체화된 에이전트를 비롯한 멀티모달 상호작용을 의료와 산업 현장에 적용하고,
+          실제 공간의 3D 복원과 Physical AI·디지털 트윈을 함께 다룹니다.</p>
         <dl class="cv">
           <dt>Principal Investigator</dt>
           <dd>Hanyang University ERICA, ICT Convergence · 2026 – present</dd>
@@ -96,17 +111,20 @@
 
   <section>
     <h2>The hosts <span class="ko-head">가상 연구실의 에이전트</span></h2>
-    <p class="section-lede">Two of the lab's members live inside the virtual space.</p>
+    <p class="section-lede">Two of the lab's members live inside the virtual space.
+      <span class="ko-inline">연구실 구성원 둘은 가상 공간 안에 삽니다.</span></p>
     <div class="hosts">
       <figure class="host">
         <img src="assets/agents/hyeongil-agent-full.png" alt="Hyeongil, the guide agent" loading="lazy">
-        <figcaption><b>Hyeongil</b> — the guide<span class="ko-inline">안내 에이전트</span><br>
-          Answers in English or Korean, walks you to what you ask about, and takes a message for the lab.</figcaption>
+        <figcaption><b>Hyeongil</b> — the guide<br>
+          Answers in English or Korean, walks you to what you ask about, and takes a message for the lab.<br>
+          <span class="ko-inline">한국어와 영어로 답하고, 물어본 곳으로 안내하며, 메시지를 대신 받아 둡니다.</span></figcaption>
       </figure>
       <figure class="host dog">
         <img src="assets/agents/jake.png" alt="Jake, the dog agent" loading="lazy">
-        <figcaption><b>Jake</b> — the lab dog<span class="ko-inline">강아지 에이전트</span><br>
-          Follows you, sits when told, and fetches a thrown ball.</figcaption>
+        <figcaption><b>Jake</b> — the lab dog<br>
+          Follows you, sits when told, and fetches a thrown ball.<br>
+          <span class="ko-inline">따라다니고, 앉으라고 하면 앉고, 던진 공을 물어 옵니다.</span></figcaption>
       </figure>
     </div>
     <p class="muted">Students join here as the lab grows.

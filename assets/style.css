@@ -611,3 +611,206 @@ a.link-card:hover { background: var(--navy-soft); }
 .card.shotcard.cutout img { object-fit: contain; background: #fff; }
 /* a button row is a row, not body copy: it must not inherit the 64ch measure */
 section p.cta-row { max-width: none; margin-top: 26px; }
+
+
+/* ---------------------------------------------------------------- Voxel, the mascot
+
+   Voxel wears a headset and sits in the masthead beside the lab mark and the lab's name.
+   Being inside the brand lockup is what makes him read as the lab's mascot rather than a
+   decoration dropped on the page, and the headset does work there too: it says what the
+   lab studies before a visitor has read a word.
+
+   He is NOT in the nav row, and that is measured rather than preferred. The row is capped
+   at 1004 px by .wrap, and the nine links with their Korean glosses leave 20 px of it free
+   against the sixty a mascot wants. There is no viewport width at which one fits - widening
+   the window does not widen the row - which is the same squeeze that cost the glosses their
+   place below 1100 px.
+
+   The artwork is 172 px across in the sprite sheet it was cut from, so it is used small and
+   never asked to scale past twice that; beyond 2x it visibly softens. */
+.voxel-mark {
+  display: inline-flex; align-items: center;
+  margin-left: 14px; padding-left: 14px;
+  border-left: 1px solid var(--line);
+  line-height: 0;
+}
+/* 72, not 52. The headset is the point of putting him here, and on a dolphin seen from the
+   side the head is a fifth of the body - at 52 px the goggles were a teal sliver that read as
+   a stripe. The pose is the one turned towards the viewer for the same reason. */
+.voxel-mark img { width: 72px; height: auto; display: block; }
+
+/* Every page head carries Voxel beside its title. The heading keeps the left of the measure
+   and he takes the right, so the two read as one opening rather than as a picture dropped
+   above a title.
+
+   He is the full artwork here, not the headset cut: that cut exists only at 172 px in the
+   sprite sheet and will not carry these sizes, and the masthead directly above already
+   establishes the headset on the same screen. */
+.head-voxel { display: flex; align-items: center; gap: 28px; }
+.head-voxel-text { flex: 1 1 auto; min-width: 0; }
+.voxel-head { margin: 0; line-height: 0; max-width: none; flex: 0 0 auto;
+              --voxel-w: clamp(132px, 17vw, 196px); }
+
+/* Join is the one page where he is allowed to be big: it is the page that asks a stranger to
+   come and work here, and a 420 px mascot beside the invitation is warmer than the lab mark
+   alone. Everywhere else he is about half that, because on those pages the writing is what the
+   visitor came for and he is only saying hello beside it. */
+.join-head .voxel-head { --voxel-w: clamp(220px, 34vw, 420px); }
+
+/* The virtual lab is the site's other invitation, and the one with room to spare: its hero is
+   a short column of words with nothing at all to the right of it. He takes that space at a
+   size between the two above - bigger than a page head because the room is there and the page
+   is asking you in, smaller than Join because Join is where he lives large.
+
+   Centred against the whole column rather than against the title, so he lands beside the two
+   paragraphs that explain the place rather than over the headline - at 1280 px his top edge
+   comes out level with the first line of them, and his tail clears the Enter button under
+   them. The only thing the column gives up for him is the status line beneath the buttons,
+   which used to run the full width of the page and now wraps inside the column like
+   everything else. */
+.xr-head .voxel-head { --voxel-w: clamp(200px, 26vw, 320px); }
+
+/* Both sizes give width back as the window narrows, because the heading shares the row with
+   him: a fixed 420 would squeeze "Come in and ask before you apply" into a column well before
+   the row itself breaks, and a fixed 196 does the same to a two-word title on a tablet.
+
+   This is a sprite strip, not an <img>, because this is where Voxel blinks. The blink is
+   four frames of the lab's own sprite sheet - open, half, shut, half - stepped through by the
+   animation below.
+
+   It is the whole character and not an eyelid laid over the still, and that was measured: the
+   still artwork and the sprite sheet are two different renders of him. Overlapping their
+   outlines gives 87% agreement, with the dorsal fin and a flipper visibly in different places,
+   so crossfading between them would make the fin jump every time he blinked.
+
+   The cost of that decision is sharpness, and it is paid unevenly. The still is a 1334 px
+   render; a sprite frame holds 178 px of real detail, padded out to a 400 px cell, and the
+   figure is drawn across three quarters of whatever width is set below - so the enlargement
+   is 0.75 x that width over 178, not the width itself. At 196 px, most page heads, he is
+   still being reduced; at the front page's 240 px he is at native size; at 320 px in the
+   virtual lab, 1.4x; and at Join's 420 px, 1.8x, where he is visibly softer than the still
+   was - that one is a deliberate trade for the blink. The masthead keeps a still image
+   because at 72 px the blink would not read anyway. */
+.voxel-anim {
+  display: block;
+  /* Each placement sets its own size; the sprite itself only needs to know the shape. */
+  width: var(--voxel-w, 300px);
+  max-width: 100%;
+  aspect-ratio: 2 / 1;
+  background-image: url("brand/voxel/voxel-blink-400.png");
+  background-repeat: no-repeat;
+  background-size: 400% 100%;     /* four frames side by side */
+  background-position: 0% 50%;    /* eyes open */
+}
+
+/* Motion turned down: one still frame, the sharp artwork, and no animation at all. Declaring it
+   here rather than in the markup means a visitor only ever downloads the one they will see. */
+@media (prefers-reduced-motion: reduce) {
+  .voxel-anim {
+    background-image: url("brand/voxel/voxel-640.png");
+    background-size: 100% 100%;
+    animation: none;
+  }
+}
+
+/* The front page is the one page with no invitation of its own - it is a map of the other
+   pages - so Voxel closes it instead of opening it, over the row of cards that says where to
+   go next. Right-aligned and bottom-aligned, which sets him down on the end of that row with
+   the 20 px the cards already hold below him. The alignment is doing the composition: the
+   heading at the other end is the site's 13 px section label, far too small to balance a
+   mascot beside it, so he is balanced against the cards underneath instead.
+
+   From about 1020 px the four cards fit on one line and the one he lands on is Join, which is
+   where he lives large - a nice accident of the order, not something the layout guarantees.
+   Below that the row wraps and he simply sits on whichever card ends the first line.
+
+   Smaller than the Join hero on purpose. There the mascot is the welcome; here the cards are
+   what the visitor is meant to read, and at roughly one card wide he reads as perched on the
+   row rather than competing with it. */
+.teasers-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
+.teasers-head h2 { margin-bottom: 0; }
+.voxel-next {
+  margin: 0 0 -6px; line-height: 0; max-width: none; flex: 0 0 auto;
+  --voxel-w: clamp(150px, 19vw, 240px);
+}
+
+/* Narrow enough that the label and the mascot stop sharing a line comfortably: same answer as
+   the Join page gives, words first and Voxel under them, rather than squeezing the label into
+   two lines next to him. */
+@media (max-width: 620px) {
+  .teasers-head { display: block; }
+  .teasers-head h2 { margin-bottom: 8px; }
+  .voxel-next { margin: 0; --voxel-w: min(58vw, 260px); }
+}
+
+/* Below the width where the two of them stop fitting side by side, the row becomes a stack:
+   heading first and Voxel under it - the words first, which is the right order on a phone, and
+   he closes the greeting rather than delaying it. */
+@media (max-width: 780px) {
+  .head-voxel { display: block; }
+  .voxel-head { margin: 18px 0 0; --voxel-w: min(42vw, 172px); }
+  .join-head .voxel-head { --voxel-w: min(62vw, 320px); }
+  /* On the virtual lab page the stack puts him between the status line and the photograph of
+     the lobby, so he is kept clear of both rather than filling the gap. */
+  .xr-head .voxel-head { --voxel-w: min(50vw, 252px); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* A slow rise and fall, small enough to read as breathing rather than as something asking
+     to be looked at. He shares the masthead with the lab's name; the name wins. */
+  .voxel-mark img { animation: voxel-swim 4.6s ease-in-out infinite; }
+  .brand:hover .voxel-mark img { animation: voxel-greet .6s ease-out; }
+  /* The same motion scaled to the size: 2 px of travel vanishes on a 196 px figure, and a
+     slower cycle on the larger ones keeps them from looking busier than the small one. The
+     swim is on the paragraph and the blink on the sprite inside it, so the two run
+     independently - he keeps drifting while he blinks, which is what makes the blink look
+     involuntary.
+
+     Every page shows two Voxels, the page's own and the one in the masthead, so the three
+     periods here are deliberately coprime-ish: 4.6s, 5.4s and 6.1s drift against each other
+     for minutes before they line up, and a pair that rises and falls in step stops reading as
+     two creatures and starts reading as one mechanism. */
+  .voxel-head { animation: voxel-swim-big 5.4s ease-in-out infinite; }
+  .voxel-next { animation: voxel-swim-big 6.1s ease-in-out infinite; }
+  .voxel-anim { animation: voxel-blink 3.7s step-end infinite; }
+}
+
+/* A blink, timed the way a blink is timed: the lids take 230 ms and the eye is open for the
+   rest of the cycle. The sprite sheet's own export loops all six frames in 480 ms, which is
+   about twice a second and reads as a twitch. step-end so each frame snaps rather than sliding.
+
+   The cycle was 6.4 s, which is about nine blinks a minute - half what a person does. It is
+   now 3.7 s, roughly sixteen a minute, which is the middle of the human range.
+
+   The percentages are a fraction of the cycle, so they had to be recomputed rather than left
+   alone: 230 ms of 3.7 s is 6.216%, against 4.0% of 6.4 s. Shortening the cycle on its own
+   would have sped the blink up to 144 ms as well, and a fast blink reads as a twitch - which
+   is the thing the original timing was avoiding. 3.7 s also stays clear of the three swim
+   periods (4.6 s, 5.4 s, 6.1 s), so the blink keeps drifting against the drift. */
+@keyframes voxel-blink {
+  0%     { background-position: 0% 50%; }        /* open */
+  93.8%  { background-position: 33.333% 50%; }   /* lids coming down   70 ms */
+  95.7%  { background-position: 66.667% 50%; }   /* shut               90 ms */
+  98.1%  { background-position: 100% 50%; }      /* opening            70 ms */
+  99.9%  { background-position: 0% 50%; }        /* open */
+}
+@keyframes voxel-swim-big {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50%      { transform: translateY(-7px) rotate(-1.2deg); }
+}
+@keyframes voxel-swim {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50%      { transform: translateY(-2px) rotate(-1.5deg); }
+}
+@keyframes voxel-greet {
+  0%   { transform: translateY(0) rotate(0deg); }
+  35%  { transform: translateY(-6px) rotate(-8deg) scale(1.05); }
+  70%  { transform: translateY(-1px) rotate(3deg) scale(1.02); }
+  100% { transform: translateY(0) rotate(0deg); }
+}
+
+/* The masthead is one row that does not wrap, so below the width where the lab's two names
+   and the university signature already fill it, Voxel steps out rather than squeezing them. */
+@media (max-width: 860px) {
+  .voxel-mark { display: none; }
+}

@@ -32,6 +32,12 @@
         <span class="ko-name">지능형 현실 연구실</span>
         <span class="en-name">Intelligent Reality Lab</span>
       </span>
+      <!-- Voxel, the lab mascot, in a headset. Part of the lockup rather than a
+           decoration, which is why he sits inside the brand link beside the name. -->
+      <span class="voxel-mark" aria-hidden="true">
+        <img src="assets/brand/voxel/voxel-hmd-344.png" width="344" height="190"
+             alt="" decoding="async">
+      </span>
     </a>
     <a class="univ-link" href="https://www.hanyang.ac.kr/" rel="noopener"
        aria-label="Hanyang University ERICA">
@@ -40,36 +46,42 @@
     </a>
   </div>
   <nav class="wrap mainnav" aria-label="Main menu">
-    <a href="index.html">Home <span class="ko-inline">홈</span></a>
-    <a href="research.html">Research <span class="ko-inline">연구</span></a>
-    <a href="publications.html">Publications <span class="ko-inline">논문</span></a>
-    <a href="news.html">News <span class="ko-inline">소식</span></a>
-    <a class="active" href="teaching.html">Teaching <span class="ko-inline">수업</span></a>
-    <a href="people.html">People <span class="ko-inline">구성원</span></a>
-    <a href="collaboration.html">Collaboration <span class="ko-inline">협력</span></a>
-    <a href="join.html">Join <span class="ko-inline">합류</span></a>
-    <a class="enter" href="xr/">Virtual Lab <span class="ko-inline">가상 연구실</span></a>
+    <a href="index.html">Home</a>
+    <a href="research.html">Research</a>
+    <a href="publications.html">Publications</a>
+    <a href="news.html">News</a>
+    <a class="active" href="teaching.html">Teaching</a>
+    <a href="people.html">People</a>
+    <a href="collaboration.html">Collaboration</a>
+    <a href="join.html">Join</a>
+    <a class="enter" href="xr/">Virtual Lab</a>
+    </span>
   </nav>
 </header>
 
 
 <div class="wrap">
 
-  <section class="page-head">
-    <p class="crumb"><a href="teaching.html">Teaching</a> · 3D User Interfaces, Fall 2026</p>
-    <h1>Term Project Requirements <span class="ko-head">과제 요구사항</span></h1>
-    <p class="lead">Build your own interactive WebXR space.
-      <span class="ko-inline">웹과 XR에서 모두 열리는 3D 공간을 직접 설계하고 구현합니다.</span></p>
-    <p class="section-lede">What is required of you depends on how many of you there are. Start by
-      walking the example space below, then read the requirements for your team size.</p>
-    <p class="ko">요구사항은 팀 인원에 따라 다릅니다. 먼저 아래 예시 공간을 직접 둘러보고,
-      해당하는 인원의 요구사항을 확인하세요.</p>
-    <p class="cta-row">
-      <a class="btn primary" href="xr/">Walk the example space <span class="ko-inline">예시 공간 둘러보기</span></a>
-      <a class="btn" href="#requirements">Requirements <span class="ko-inline">인원별 요구사항</span></a>
-      <!-- The course server lives on the lab Lightsail at /3dui/. Once irlab.hanyang.ac.kr points there, this can become "/3dui/". -->
-      <a class="btn" href="https://13-125-125-221.sslip.io/3dui/">Student spaces <span class="ko-inline">학생 공간 갤러리</span></a>
-    </p>
+  <section class="page-head head-voxel">
+    <div class="head-voxel-text">
+      <p class="crumb"><a href="teaching.html">Teaching</a> · 3D User Interfaces, Fall 2026</p>
+      <h1>Term Project Requirements <span class="ko-head">과제 요구사항</span></h1>
+      <p class="lead">Build your own interactive WebXR space.
+        <span class="ko-inline">웹과 XR에서 모두 열리는 3D 공간을 직접 설계하고 구현합니다.</span></p>
+      <p class="section-lede">What is required of you depends on how many of you there are. Start by
+        walking the example space below, then read the requirements for your team size.</p>
+      <p class="ko">요구사항은 팀 인원에 따라 다릅니다. 먼저 아래 예시 공간을 직접 둘러보고,
+        해당하는 인원의 요구사항을 확인하세요.</p>
+      <p class="cta-row">
+        <a class="btn primary" href="xr/">Walk the example space <span class="ko-inline">예시 공간 둘러보기</span></a>
+        <a class="btn" href="#requirements">Requirements <span class="ko-inline">인원별 요구사항</span></a>
+        <!-- The course server lives on the lab Lightsail at /3dui/. Once irlab.hanyang.ac.kr points there, this can become "/3dui/". -->
+        <a class="btn" href="https://13-125-125-221.sslip.io/3dui/">Student spaces <span class="ko-inline">학생 공간 갤러리</span></a>
+      </p>
+    </div>
+    <!-- Voxel beside the title, as on every page head. Decorative - the heading already says
+         what the page is, so he is hidden from a screen reader rather than described to it. -->
+    <p class="voxel-head" aria-hidden="true"><span class="voxel-anim"></span></p>
   </section>
 
   <section id="example">

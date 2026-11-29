@@ -32,6 +32,12 @@
         <span class="ko-name">지능형 현실 연구실</span>
         <span class="en-name">Intelligent Reality Lab</span>
       </span>
+      <!-- Voxel, the lab mascot, in a headset. Part of the lockup rather than a
+           decoration, which is why he sits inside the brand link beside the name. -->
+      <span class="voxel-mark" aria-hidden="true">
+        <img src="assets/brand/voxel/voxel-hmd-344.png" width="344" height="190"
+             alt="" decoding="async">
+      </span>
     </a>
     <a class="univ-link" href="https://www.hanyang.ac.kr/" rel="noopener"
        aria-label="Hanyang University ERICA">
@@ -40,31 +46,37 @@
     </a>
   </div>
   <nav class="wrap mainnav" aria-label="Main menu">
-    <a href="index.html">Home <span class="ko-inline">홈</span></a>
-    <a href="research.html">Research <span class="ko-inline">연구</span></a>
-    <a href="publications.html">Publications <span class="ko-inline">논문</span></a>
-    <a class="active" href="news.html">News <span class="ko-inline">소식</span></a>
-    <a href="teaching.html">Teaching <span class="ko-inline">수업</span></a>
-    <a href="people.html">People <span class="ko-inline">구성원</span></a>
-    <a href="collaboration.html">Collaboration <span class="ko-inline">협력</span></a>
-    <a href="join.html">Join <span class="ko-inline">합류</span></a>
-    <a class="enter" href="xr/">Virtual Lab <span class="ko-inline">가상 연구실</span></a>
+    <a href="index.html">Home</a>
+    <a href="research.html">Research</a>
+    <a href="publications.html">Publications</a>
+    <a class="active" href="news.html">News</a>
+    <a href="teaching.html">Teaching</a>
+    <a href="people.html">People</a>
+    <a href="collaboration.html">Collaboration</a>
+    <a href="join.html">Join</a>
+    <a class="enter" href="xr/">Virtual Lab</a>
+    </span>
   </nav>
 </header>
 
 
 <div class="wrap">
-  <section class="page-head">
-    <h1>News <span class="ko-head">소식 · 발표 · 수상</span></h1>
-    <p class="lead">What the lab has been doing lately.
-      <span class="ko-inline">최근 소식과 초청 발표, 수상 소식입니다.</span></p>
-    <div class="filters" id="newsFilters" role="tablist" aria-label="Filter news">
-      <button class="chip active" data-type="all">All</button>
-      <button class="chip" data-type="news">News</button>
-      <button class="chip" data-type="talk">Talks</button>
-      <button class="chip" data-type="award">Awards</button>
-      <button class="chip" data-type="visit">Milestones</button>
+  <section class="page-head head-voxel">
+    <div class="head-voxel-text">
+      <h1>News <span class="ko-head">소식 · 발표 · 수상</span></h1>
+      <p class="lead">What the lab has been doing lately.
+        <span class="ko-inline">최근 소식과 초청 발표, 수상 소식입니다.</span></p>
+      <div class="filters" id="newsFilters" role="tablist" aria-label="Filter news">
+        <button class="chip active" data-type="all">All</button>
+        <button class="chip" data-type="news">News</button>
+        <button class="chip" data-type="talk">Talks</button>
+        <button class="chip" data-type="award">Awards</button>
+        <button class="chip" data-type="visit">Milestones</button>
+      </div>
     </div>
+    <!-- Voxel beside the title, as on every page head. Decorative - the heading already says
+         what the page is, so he is hidden from a screen reader rather than described to it. -->
+    <p class="voxel-head" aria-hidden="true"><span class="voxel-anim"></span></p>
   </section>
   <section>
     <ul class="news" id="newsList"></ul>
