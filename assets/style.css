@@ -393,6 +393,10 @@ ul.pubs li.no-img { grid-template-columns: 1fr; }
 .card-figure:hover img { border-color: var(--navy); }
 .card-figure span { display: block; margin-top: 6px; color: var(--muted); font-size: 13px; }
 
+/* The four research badges are one line each except "01 - Understand & Represent", which
+   wraps to two. Reserving two lines keeps the four pictures on one horizontal line. */
+#researchCards .badge { min-height: 42px; }
+
 /* ---------------------------------------------------------------- news */
 ul.news { list-style: none; padding: 0; margin: 22px 0 0; }
 ul.news li {

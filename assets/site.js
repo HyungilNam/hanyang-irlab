@@ -288,7 +288,11 @@
 
   /* ------------------------------------------------- symbols for the research areas
      Drawn rather than photographed: a lab figure is specific to one project, a symbol says what the
-     whole area is about. Same line language as the floor plan in the hero.                        */
+     whole area is about. Same line language as the floor plan in the hero.
+     These are still what the hero list on the home page uses, and they remain the fallback for a
+     research card with no "image:" of its own. The four research cards now carry a picture each
+     (research.txt, image:) and show that instead - a staged scene of the direction, not a figure
+     lifted out of one paper, which is why the caption calls each one an illustration.             */
   var AREA_ICONS = {
     // 01 Understand & Represent — a real object caught inside a scan frame and rebuilt as geometry,
     // the brass dots being the measured points the reconstruction is made of.
@@ -400,7 +404,16 @@
         researchList.innerHTML = items.map(function (a) {
           return '<article class="card">' +
             (a.badge ? '<span class="badge">' + esc(a.badge) + '</span>' : "") +
-            areaIcon(a.icon || "") +
+            // A card with its own picture shows that instead of the symbol icon - two
+            // pictures at the top of one small card is one too many. Clicking opens the
+            // full image, the way a publication figure does.
+            (a.image
+              ? '<a class="card-figure" href="assets/research/' + esc(a.image) + '" ' +
+                  'target="_blank" rel="noopener" title="Open the full image">' +
+                  '<img src="assets/research/' + esc(a.image) + '" alt="" loading="lazy">' +
+                  (a.caption ? '<span>' + esc(a.caption) + '</span>' : "") +
+                '</a>'
+              : areaIcon(a.icon || "")) +
             '<h3>' + esc(a.title).replace(/\s*\/\s*/, "<br>") + '</h3>' +
             (a.ko ? '<p class="ko">' + esc(a.ko) + '</p>' : "") +
             (a.body ? '<p>' + esc(a.body) + '</p>' : "") +
