@@ -8,6 +8,7 @@
 #   title   : 제목. / 를 넣으면 그 자리에서 줄바꿈됩니다 (윗줄 = 분야, 아랫줄 = 세부).
 #   ko      : 한국어 한두 문장 (연구 페이지 카드에 들어갑니다)
 #   shortko : 대문 오른쪽 목록에 쓰는 한 줄 요약. 없으면 ko 가 대신 쓰입니다
+#   shorttitle : 대문에서만 쓰는 짧은 제목. 없으면 title 의 / 앞부분이 쓰입니다
 #   body    : 영어 설명
 #   icon    : represent | interact | adapt | connect  ← 카드에 그려지는 상징 아이콘
 #   image   : 카드 맨 위에 들어갈 그림 파일 이름 (assets/research/ 안). 없으면 icon 이 대신 그려집니다.
@@ -46,6 +47,7 @@ icon: adapt
 image: area03_human.jpg
 caption: Illustration - an agent matching a person's posture
 title: Human Understanding & Embodied Agents / Human Behavior, Social & Adaptive Interaction
+shorttitle: Human Understanding
 shortko: 사람을 읽고, 그에 맞춰 반응하는 에이전트
 ko: 음성·제스처·시선에서 사람의 상태를 읽어 내고, 그에 맞춰 반응하는 에이전트를 만듭니다. 읽어 낸 것을 다음 사람에게도 통하는 모델로 씁니다.
 body: Reading a person's cognitive, emotional and social state from voice, gesture and gaze, and turning what is read into behavior an agent can actually run. The aim is models general enough to carry from one person, and one session, to the next.

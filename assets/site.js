@@ -279,7 +279,7 @@
           // Only the first half of the title here - the part before the "/" names the field, the
           // part after it lists the sub-areas, which is detail the research page is for. Likewise
           // "shortko:" rather than "ko:": one line, so four pictures fit where four paragraphs were.
-          var head = esc(a.title).split(/\s*\/\s*/)[0];
+          var head = esc(a.shorttitle || String(a.title || "").split(/\s*\/\s*/)[0]);
           var line = a.shortko || a.ko || "";
           return "<li>" +
             (a.image
